@@ -28,3 +28,11 @@ Backend: Next.js (API) · Frontend: React + Vite.
 cd trivia-backend
 npm install
 npm run dev
+```
+
+### Frontend (Next.js API)
+```bash
+cd trivia-frontend
+npm install
+npm run dev
+```
