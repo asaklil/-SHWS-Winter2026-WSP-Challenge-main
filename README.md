@@ -30,7 +30,7 @@ npm install
 npm run dev
 ```
 
-### Frontend (Next.js API)
+### Frontend (React & Vite)
 ```bash
 cd trivia-frontend
 npm install
